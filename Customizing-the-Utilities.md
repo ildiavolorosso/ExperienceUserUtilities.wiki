@@ -2,8 +2,6 @@ Salesforce Flow is a powerful, flexible point-and-click tool that allows you to 
 
 The flows included in the package are marked as templates. That means you can either use them as-is, or save copies of them and customize those copies to suit your administrative needs. There are many resources and accelerators available to add functionality to your flows:
 
-
-
 Item | Details
 -- | --
 Unofficial SF | A site dedicated to Flow extensibility. Contains dozens of free custom components and other extensions, as well as blog posts on how to use Flow & NBA.
