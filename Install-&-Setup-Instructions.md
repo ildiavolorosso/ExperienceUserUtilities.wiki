@@ -30,9 +30,15 @@ Add a _Flow_ component to the page, in an area that makes sense for your intende
 ![Lightning App Builder](https://github.com/ildiavolorosso/ExperienceUserUtilities/raw/main/images/screenshots/5.ss.contactpageedit.png)
 **NOTE:** This flow will NOT currently work on Person Account pages. The flow expects a contact ID, but person account pages provide an account ID to on-page components. If Person Accounts are enabled in your org, you can try creating your own flow that extracts the ContactId and passing it to these flows as Subflows.
 
-OPTIONAL: ## Enabling The Experience User Update Contact Check Flow
+## Enabling The Experience User Update Contact Check Flow
 Experience Cloud users have an associated Contact record. Since Experience Cloud sites allow self-service updates of the User record, the primary email, phone, and mobile phone fields on the Contact record can sometimes get out of sync. The package installs an inactive Flow that monitors for changes to the User record, then takes action when the email, phone, or mobile phone fields on the user record do not match the corresponding fields on the associated Contact record.
 
 The flow, when active, will assign a task to the Contact owner to review the user record details and make appropriate updates to the Contact record when one of these fields does not match. We've taken this approach because it's the least intrusive option, but the flow can be used as a starting point to automate Contact changes if you desire.
 
 To enable the flow, take the following steps:
+* Navigate to Setup. 
+* In Setup, navigate to Process Automation --> Flows. This will display a list of available flows.
+* Locate the **Experience User Update Contact Check** flow in the list. Click the dropdown menu next to it, and select **View Details and Versions**. ![Details and Versions](https://github.com/ildiavolorosso/ExperienceUserUtilities/blob/main/images/screenshots/9.View-Details-And-Versions.png?raw=true)
+* Activate the latest version of the flow. ![Activate Flow](https://github.com/ildiavolorosso/ExperienceUserUtilities/blob/main/images/screenshots/8.Activate-User-Flow.png?raw=true)
+
+Activating this flow will cause it to monitor for changes to Experience Cloud User records. If these records are updated (by the user or by an internal user) to have their phone numbers or email address out of sync with their Contact record, the flow will automatically assign a task (if one has not been created already) to the owner of the Contact record to review. You may use this templated flow as a starting point for deeper automations on this topic.
