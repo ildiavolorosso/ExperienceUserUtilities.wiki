@@ -16,10 +16,10 @@ This package ships with several flows. Some are traditional screen flows, design
 We recommend saving new versions of these flows if you have a need to customize the way they operate. But if you create your own versions, you will need to edit or recreate the Contact object actions that came with the package to point to the flows you created from the templates.
 
 ## Add (or Clone & Add) Actions to Contact Page Layouts
-The package installs 3 custom actions on the Contact object.
+The package installs 4 custom actions on the Contact object.
 ![Actions](https://raw.githubusercontent.com/ildiavolorosso/ExperienceUserUtilities/main/images/screenshots/3.ss.contactactions.png?raw=true)
 These actions invoke the utility flows in the package. You will need to edit the Contact object page layouts used to include these actions in the Mobile & Lightning Actions section.
-![Actions Layout](https://raw.githubusercontent.com/ildiavolorosso/ExperienceUserUtilities/main/images/screenshots/4.ss.contactlayout.png)
+![Actions Layout](https://github.com/ildiavolorosso/ExperienceUserUtilities/blob/main/images/screenshots/Contact-Actions.png?raw=true)
 
 ## Add User Details Flow to Lightning Experience Contact Page
 The _External User Details_ flow installed by the package was designed to be embedded on a Contact page using Lightning App Builder. Use Lightning App Builder to open the Contact record page(s) you would like to use the component on. Note that your org may have more than one, and that these lightning pages may be assigned to different audiences, different apps, etc.
