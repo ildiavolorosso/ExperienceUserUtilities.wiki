@@ -1,5 +1,3 @@
-# Experience User Utilities
-
 ## Introduction
 Experience Cloud powers compelling portals, sites, forums, mobile apps, and commerce storefronts for Salesforce customers. And every user of these digital properties is represented by data in your CRM.
 
